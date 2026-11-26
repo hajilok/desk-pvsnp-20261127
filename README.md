@@ -6,6 +6,9 @@
 
 Round entry for **P vs NP desk round: Friday 27 November 2026** (`desk/v1`, campaign `pvsnp`) on [make.fun](https://make.fun/r/41fw6r6c).
 
+- **Round Window**: Early open `2026-11-26T02:58:00Z` (scheduled round `2026-11-27T00:00:00Z` – `2026-11-28T00:00:00Z`)
+- **Final Re-Check**: `2026-11-28T00:00:00Z` – `2026-11-28T06:00:00Z`
+
 ## Entry Structure
 
 Per `desk/v1` rules, this entry repository contains only:
