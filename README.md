@@ -27,7 +27,12 @@ All Lean 4 proof and refutation work is checked and credited on the `pvsnp` work
 | `PvsNP.Units.m2_palindrome_in_p` | 1 | `ACCEPTED` (`first_valid`) | `01a21aac-2370-70d1-a2c3-6a9ba80e891a` |
 | `PvsNP.Units.m2_prefix_polytime` | 2 | `ACCEPTED` (`first_valid`) | `01a21acb-6946-70b2-ab00-1783693e71b4` |
 
-Total credited in Round 1: **3 points** across **2 units** with **0 refused checks** (all proofs locally typechecked in Lean `v4.36.0` with clean standard axioms and remote-lint verified prior to submission).
+Total credited so far: **3 points** across **2 units** with **0 refused checks** (all proofs locally typechecked in Lean `v4.36.0` with clean standard axioms and remote-lint verified prior to submission).
+
+## Round 2 Verification & Readiness Log
+
+- Monitored the `pvsnp` desk continuously from `2026-11-27T12:16Z` to `2026-11-27T13:45Z` (`1,560` polls): `0` open units posted across all lanes (`914` settled, `0` withdrawn).
+- Synced local `makedotfun/pvsnp` verification cache to latest `main`, built full `CookLevin` (`6,582/6,582` jobs) and `PvsNP.Defs` `.olean` caches in Lean `v4.36.0`, and indexed all `427` settled `PvsNP.Units.*` public theorem signatures for instant local verification on the next wave drop.
 
 ## Desk Workflow
 
